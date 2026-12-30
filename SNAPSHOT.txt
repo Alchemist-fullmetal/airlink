@@ -1,0 +1,4 @@
+AirLink v0.7.0 Sculpt — Diagnostics revision 2
+Build: 0.7.0-sculpt-diagnostics.1
+Base: Sculpt Preview; no desktop/transfer behavior redesign.
+Target: Windows amd64, iPhone standalone web app

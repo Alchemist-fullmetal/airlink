@@ -1,0 +1,11 @@
+Sculpt diagnostics.1 verification
+Go test ./...:
+ok  	airlink	0.779s
+Windows amd64 CGO=0 cross-build passed; PE32+ inspected.
+JavaScript syntax checks passed.
+PASS: diagnostic coverage and privacy fixture checks
+PASS: Sculpt production adapter HTTP fallback , permission state, pairing, touchpad size, click, shortcut, desktop frame & absolute coordinates, media, root listing, upload receipt. Browser uses simulated Windows responses.
+PASS: diagnostic coverage and privacy fixture checks
+PASS: Sculpt production adapter mock WSS , permission state, pairing, touchpad size, click, shortcut, desktop frame & absolute coordinates, media, root listing, upload receipt. Browser uses simulated Windows responses.
+Offline analyzer validated on example legacy trace.
+Not verified: real Windows/iPhone for this build, native picker internals, physical latency, file throughput, large uploads, fullscreen fix (intentionally not implemented).

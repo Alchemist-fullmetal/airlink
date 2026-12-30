@@ -1,0 +1,7 @@
+# AirLink v0.8.1 release contents
+
+AirLink project code: MIT, supplied notices/LICENSE. React 16 and ReactDOM: MIT, notices/REACT-LICENSE.txt. Their minified sources are shipped once under source/web/sculpt/vendor; old HTTP asset names are aliases. Go runtime and standard library: BSD-style Go license in notices/Go-LICENSE.txt. Go source build has no third-party module requirements. Windows APIs (DXGI/D3D11, GDI, DPAPI, input, media) are provided by Windows; no DLLs, external codecs or RustDesk/AGPL code are bundled.
+
+Audio: Kenney **UI Audio**, click1.ogg, and **Interface Sounds**, switch_001.ogg, cropped/normalized/converted by the supplied project to 32 kHz mono PCM16. The two original pack notices explicitly dedicate the samples under CC0; copies are in notices/ and source/SCULPT-AUDIO/. The source manifest maps the exact files to edits. Only kenTap and kenSwitch are shipped, including in the offline JS bank. Pitch and gain distinguish the seven input/event groups and both presets. The other v0.8.0 recordings had insufficient license evidence and were removed from both binary inputs and source. Historical upstream descriptions are not redistribution grants. No unverified audio was included in a baseline ZIP inside this delivery.
+
+Python, Playwright, Chromium, Node, Go compiler and Windows measurement tools are development/verification dependencies, not shipped runtimes. Fixture screenshots are development-only assets. No blanket legal opinion or signing certificate is implied.

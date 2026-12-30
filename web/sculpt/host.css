@@ -1,0 +1,13 @@
+/* Actual host integration and mobile input sizing */
+.v8-screen .v8-remote-workspace .v8-touch:not(.large){height:clamp(340px,49dvh,500px);min-height:340px}.v8-screen .v8-touch.large{height:65dvh;min-height:340px}.desktop-stage .desktop-frame{position:absolute;left:50%;top:50%;max-width:none;max-height:none;pointer-events:none;object-fit:contain;transform:translate(-50%,-50%);user-select:none}.desktop-stage .desktop-frame:not([src]){display:none}.host-preview{max-width:100%;max-height:55dvh;object-fit:contain}.pad-active .pad-caustic:after,.pad-active .v8-pad-centre .g-icon{animation:none!important}.v8-screen.desktop-input .ambient-field{animation:none!important}@media(max-height:500px) and (orientation:landscape){.v8-screen .v8-remote-workspace .v8-touch:not(.large){height:60dvh;min-height:210px}.v8-screen .v8-touch.large{min-height:210px}} 
+/* Preserve the large pad and click targets even at a 796px standalone viewport. */
+.mouse-workspace .section-intro{display:none}.mouse-workspace .v8-remote-workspace>.v8-inline{min-height:42px}.mouse-workspace .v8-remote-workspace .v8-touch:not(.large){height:clamp(320px,52dvh,510px);min-height:320px}.mouse-workspace .mouse-click-cluster .action-state.state-confirmed{display:none}@media(max-height:500px) and (orientation:landscape){.mouse-workspace .v8-remote-workspace .v8-touch:not(.large){height:60dvh;min-height:210px}}
+/* Portals escape the shell's transform and clip. visualViewport handles standalone Safari. */
+body>.v8-desktop.desktop-full{box-sizing:border-box;position:fixed;display:flex;flex-direction:column;gap:6px;inset:auto;left:var(--ds-x,0px);top:var(--ds-y,0px);width:var(--ds-w,100vw);height:var(--ds-h,100vh);max-height:none;overflow:hidden;z-index:100;color:#f4f1fb;background:#100e16}
+body>.v8-desktop.desktop-full .desktop-stage{box-sizing:border-box;flex:1 1 auto;height:0;min-height:0;width:100%;border:0}
+body>.v8-desktop.desktop-full .desktop-tools{position:static;flex:0 1 auto;max-height:42%;width:auto;max-width:none;overflow-y:auto}
+body>.v8-desktop.desktop-full .desktop-stats{flex:0 0 auto}
+@media(orientation:landscape) and (max-height:550px){body>.v8-desktop.desktop-full .desktop-tools{max-height:30%}}
+
+/* One transient notice slot, never intercept touch or cover the bottom navigation. */
+.v8-screen .toast {bottom:calc(91px + env(safe-area-inset-bottom, 0px));pointer-events:none;max-height:18vh;overflow:auto;}

@@ -1,0 +1,8 @@
+AIRLINK v0.7.0-preview SCULPT — build verification
+PASS: 30 Go test functions, race detector, Linux host; includes existing guard, TLS, WSS, files, drag and media tests and new resumable-offset, desktop permission/revocation and system command allowlist tests.
+PASS: Windows amd64 executable cross-compiled with CGO disabled, PE32+ inspected. No Rust or other runtime installed.
+PASS: JavaScript syntax checks for production modules and transport.
+PASS: Real local diagnostic HTTPS server: rejects untrusted certificate/plaintext, wrong Host/Origin, unauthenticated WebSocket; CLI EOF teardown.
+PASS: Sculpt UI + real adapter with simulated Windows HTTP responses: pairing, touchpad size at 414x896 and 414x796, click, keyboard chord, fixture desktop frame and absolute pointer, media state, roots, chunked upload and saved-file receipt; zero page errors.
+NOT VERIFIED: Second Sculpt browser mock WSS run exceeded command timeout, no result; existing Go WSS tests passed. Do not treat this as a full new frontend WSS verification.
+NOT VERIFIED: physical Windows screen capture or input, actual iPhone/PWA layout, transfer throughput, large 1 GiB transfer, hardware metrics/power/app launch, 30/60 FPS, native audio quality, or physical network recovery. Desktop screenshots use a synthetic test fixture. No RustDesk/WebRTC implementation included.

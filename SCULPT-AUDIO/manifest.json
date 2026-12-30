@@ -1,0 +1,22 @@
+[
+  {
+    "name": "kenTap",
+    "source": "kenney_ui-audio.zip/Audio/click1.ogg",
+    "source_window": [
+      0,
+      0.094
+    ],
+    "duration_ms": 40.8,
+    "peak": 0.72
+  },
+  {
+    "name": "kenSwitch",
+    "source": "kenney_interface-sounds.zip/Audio/switch_001.ogg",
+    "source_window": [
+      0,
+      0.618
+    ],
+    "duration_ms": 133.9,
+    "peak": 0.72
+  }
+]

@@ -1,0 +1,49 @@
+/* V8.3 — compact sculpted controls. Scoped to input workspaces; all themes share tokens. */
+.v8-screen .keyboard-box{padding:0;gap:10px}
+.v8-screen .keyboard-box>.v8-panel:has(.v8-shortcuts){padding:0!important;border:0;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.v8-screen .keyboard-box>.v8-panel:has(.v8-shortcuts):before,.v8-screen .keyboard-box>.v8-panel:has(.v8-shortcuts):after{display:none}
+.v8-screen .v8-shortcuts{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.v8-screen .shortcut-tile-wrap{min-width:0}
+.v8-screen.essence-screen .shortcut-tile.g-button,.v8-screen.essence-screen .control-capsule.g-button,.v8-screen.essence-screen .shortcut-create.g-button,.v8-screen.essence-screen .physical-key.g-button{
+ background:radial-gradient(ellipse at 13% 0%,rgba(var(--ess-rgb),calc(.09 + var(--ess-glow)*.24)),transparent 65%),linear-gradient(150deg,rgba(var(--ess-rgb),.12),rgba(var(--ess-rgb),.045) 65%,rgba(var(--ess-rgb),.15));
+ border:1px solid rgba(var(--ess-rgb),calc(.18 + var(--ess-glass)*.26));
+ box-shadow:inset 0 1px 1px #ffffff26,inset 0 -1px 3px rgba(var(--ess-rgb),.17),0 3px 8px #0004;
+ backdrop-filter:none;-webkit-backdrop-filter:none;transform:scale(var(--press,1));
+}
+.v8-screen.essence-screen .shortcut-tile.g-button{height:62px;min-height:62px;border-radius:21px;padding:8px 10px!important;gap:10px;justify-content:flex-start;text-align:left}
+.v8-screen .shortcut-tile>.g-icon{width:23px;height:23px;flex:none;margin-left:2px;color:var(--ess-light);filter:drop-shadow(0 1px 3px rgba(var(--ess-rgb),.35));transition:transform .22s cubic-bezier(.2,.8,.2,1.2)}
+.v8-screen .shortcut-copy{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;z-index:1}
+.v8-screen .shortcut-title{font-size:13px;line-height:1.15;font-weight:650;white-space:normal;overflow-wrap:anywhere}
+.v8-screen .shortcut-chord{display:inline-flex;align-items:center;min-height:17px;padding:2px 6px;border-radius:8px;background:rgba(var(--ess-rgb),.12);color:var(--ess-light);font-size:10px;font-weight:500;line-height:1.15;white-space:normal;overflow-wrap:anywhere;box-shadow:inset 0 1px 1px #ffffff10}
+.v8-screen.essence-screen .shortcut-create.g-button{min-height:45px;border-radius:999px;justify-content:flex-start;padding:8px 16px!important;gap:12px}
+.v8-screen .shortcut-create>.g-icon{color:var(--ess-light);width:20px;height:20px}
+.v8-screen .mouse-click-cluster.button-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.v8-screen.essence-screen .control-capsule.g-button{border-radius:999px;min-height:44px;padding:7px 9px!important;gap:6px;font-size:12px}
+.v8-screen.essence-screen .mouse-click-cluster .control-capsule.g-button{height:58px;min-height:58px;flex-direction:column;gap:4px;border-radius:21px;font-size:11px;white-space:nowrap}
+.v8-screen .mouse-click-cluster .g-icon{width:23px;height:23px;color:var(--ess-light)}
+.v8-screen.essence-screen .control-capsule.is-active,.v8-screen.essence-screen .shortcut-tile[data-pressed],.v8-screen.essence-screen .control-capsule[data-pressed]{background:radial-gradient(ellipse at var(--mx,50%) var(--my,40%),rgba(var(--ess-rgb),.42),transparent 75%),linear-gradient(145deg,rgba(var(--ess-rgb),.24),rgba(var(--ess-rgb),.09));border-color:rgba(var(--ess-rgb),.7);box-shadow:inset 0 1px 2px #fff5,inset 0 -1px 5px rgba(var(--ess-rgb),.3),0 0 10px rgba(var(--ess-rgb),.16)}
+.v8-screen .shortcut-tile[data-pressed]>.g-icon{transform:scale(.88) translateY(1px)}
+.v8-screen .v8-keys{gap:5px}
+.v8-screen.essence-screen .physical-key.g-button{min-height:44px;border-radius:10px;padding:4px 2px!important;font-size:12px;box-shadow:inset 0 1px 1px #ffffff25,inset 0 -3px 0 #0004,0 2px 4px #0004}
+.v8-screen.essence-screen .physical-key.special-key{font-size:10px;background:linear-gradient(150deg,rgba(var(--ess-rgb),.22),rgba(var(--ess-rgb),.07))}
+.v8-screen.essence-screen .physical-key[data-pressed]{box-shadow:inset 0 2px 4px #0005;background:rgba(var(--ess-rgb),.24)}
+.v8-screen .v8-remote-workspace>.v8-inline>.g-button{border-radius:999px;padding:7px 11px!important}
+.v8-screen .v8-remote-workspace>.v8-panel{padding:10px 12px!important}
+.v8-screen .v8-remote-workspace>.v8-panel .range-row{gap:5px}
+.v8-screen .v8-shortcuts .action-state,.v8-screen .mouse-click-cluster .action-state{font-size:9px;line-height:1.1;min-height:0}
+.v8-screen.essence-screen .shortcut-tile:disabled,.v8-screen.essence-screen .control-capsule:disabled,.v8-screen.essence-screen .physical-key:disabled{opacity:.45;filter:none;transform:none}
+@media(max-width:360px){.v8-screen .shortcut-tile>.g-icon{width:20px;height:20px}.v8-screen.essence-screen .shortcut-tile.g-button{gap:7px;padding:7px!important}.v8-screen .shortcut-title{font-size:12px}.v8-screen.essence-screen .mouse-click-cluster .control-capsule.g-button{font-size:10px;padding:5px 2px!important}}
+@media(prefers-reduced-motion:reduce){.v8-screen .shortcut-tile>.g-icon{transition:none;transform:none!important}}
+.v8-screen.motion-off .shortcut-tile>.g-icon{transition:none;transform:none!important}
+/* Refine the approved capsule design: one quiet rim, local light, no nested plate. */
+.v8-screen .v8-shortcuts>.shortcut-tile-wrap:last-child:nth-child(odd){grid-column:1/-1}
+.v8-screen.essence-screen .shortcut-tile.g-button:after,.v8-screen.essence-screen .control-capsule.g-button:after,.v8-screen.essence-screen .physical-key.g-button:after{opacity:.30}
+.v8-screen.essence-screen .shortcut-tile.g-button:before,.v8-screen.essence-screen .control-capsule.g-button:before{opacity:.52}
+.v8-screen .v8-remote-workspace .v8-touch:not(.large){height:clamp(235px,30dvh,300px);min-height:235px}
+.v8-screen .v8-remote-workspace .eyebrow{font-size:10px;letter-spacing:.13em;font-weight:600;color:var(--ess-light)}
+.v8-screen .keyboard-box .v8-note{font-size:11px;line-height:1.4}
+.v8-screen .brand{gap:8px}
+.v8-screen .brand-mark{width:32px;height:32px;filter:drop-shadow(0 2px 4px #ad8bea44)}
+.v8-screen .unified-launch .brand-mark{width:82px;height:82px}
+
+.smart-card{padding:12px 14px;border-radius:18px;background:var(--panel,rgba(130,150,180,.09))}.gyro-clutch{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;min-height:52px;border-radius:16px;border:1px solid currentColor;color:inherit;background:transparent;font:inherit}.gyro-clutch:active{background:rgba(122,150,180,.17)}

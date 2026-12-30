@@ -1,0 +1,11 @@
+/AirLink.exe
+*.exe
+*.zip
+/SHA256.txt
+/__pycache__/
+**/__pycache__/
+/tests/artifacts/
+/tests/example-replay-report.json
+/previews/
+*.airtrace.local.json
+*.log

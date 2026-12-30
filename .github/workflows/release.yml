@@ -1,0 +1,66 @@
+name: AirLink verify portable Windows builds
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-go@v5
+      with:
+        go-version: '1.27.5'
+        cache: false
+    - name: Test Windows ABI without capturing or controlling a desktop
+      shell: pwsh
+      run: |
+        go test -run 'TestDXGIABIStructures|TestReadbackRingTransitions|TestReuseAndScrub' -count=1 .
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+    - name: Cross-build both portable executables and write hashes
+      shell: pwsh
+      run: |
+        $env:GOOS='windows'; $env:CGO_ENABLED='0'
+        foreach($arch in @('amd64','arm64')) {
+          $env:GOARCH=$arch; $name=if($arch -eq 'amd64'){'AirLink.exe'}else{'AirLink-arm64.exe'}
+          go build -trimpath -buildvcs=false -ldflags='-s -w' -o $name .
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $hash=(Get-FileHash $name -Algorithm SHA256).Hash.ToLower()
+          "$hash  $name" | Out-File -Encoding ascii -Append SHA256.txt
+        }
+    - uses: actions/upload-artifact@v4
+      with:
+        name: AirLink-windows-builds
+        path: |
+          AirLink.exe
+          AirLink-arm64.exe
+          SHA256.txt
+  tagged-release:
+    # Preserve the existing maintainer-triggered tag release; manual workflow
+    # dispatch only verifies/builds. This job is not run by the local packager.
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/')
+    needs: verify
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/download-artifact@v4
+      with:
+        name: AirLink-windows-builds
+        path: verified
+    - name: Publish verified tagged assets
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        $files=@('verified/AirLink.exe','verified/AirLink-arm64.exe','verified/SHA256.txt')
+        gh release view $env:GITHUB_REF_NAME *> $null
+        if ($LASTEXITCODE -eq 0) {
+          gh release upload $env:GITHUB_REF_NAME @files --clobber
+        } else {
+          gh release create $env:GITHUB_REF_NAME @files --verify-tag --generate-notes
+        }
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

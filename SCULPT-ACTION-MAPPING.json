@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "move",
+    "permission": "mouse",
+    "kind": "command",
+    "target": "move",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "move"
+  },
+  {
+    "id": "scroll",
+    "permission": "mouse",
+    "kind": "command",
+    "target": "scroll",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "scroll"
+  },
+  {
+    "id": "left",
+    "permission": "mouse",
+    "kind": "command",
+    "target": "left",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "left"
+  },
+  {
+    "id": "right",
+    "permission": "mouse",
+    "kind": "command",
+    "target": "right",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "right"
+  },
+  {
+    "id": "double",
+    "permission": "mouse",
+    "kind": "command",
+    "target": "double",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "double"
+  },
+  {
+    "id": "drag-start",
+    "permission": "mouse",
+    "kind": "command",
+    "target": "drag-start",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "drag-start"
+  },
+  {
+    "id": "drag-keep",
+    "permission": "mouse",
+    "kind": "command",
+    "target": "drag-keep",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "drag-keep"
+  },
+  {
+    "id": "drag-end",
+    "permission": "mouse",
+    "kind": "command",
+    "target": "drag-end",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "drag-end"
+  },
+  {
+    "id": "text",
+    "permission": "keyboard",
+    "kind": "command",
+    "target": "text",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "text"
+  },
+  {
+    "id": "key",
+    "permission": "keyboard",
+    "kind": "command",
+    "target": "key",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "key"
+  },
+  {
+    "id": "volume",
+    "permission": "media",
+    "kind": "command",
+    "target": "volume",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "volume"
+  },
+  {
+    "id": "mute-set",
+    "permission": "media",
+    "kind": "command",
+    "target": "mute-set",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "mute-set"
+  },
+  {
+    "id": "media-action",
+    "permission": "media",
+    "kind": "command",
+    "target": "media-action",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "media-action"
+  },
+  {
+    "id": "seek",
+    "permission": "media",
+    "kind": "command",
+    "target": "seek",
+    "confirm": false,
+    "callback": "app.run / app.fast \u2192 client.dispatch",
+    "capability": "seek"
+  },
+  {
+    "id": "files.status",
+    "permission": "read",
+    "kind": "file",
+    "target": "files-status",
+    "confirm": false,
+    "callback": "app.run / app.quiet \u2192 client.file",
+    "capability": "files.status"
+  },
+  {
+    "id": "files.list",
+    "permission": "read",
+    "kind": "file",
+    "target": "files-list",
+    "confirm": false,
+    "callback": "app.run / app.quiet \u2192 client.file",
+    "capability": "files.list"
+  },
+  {
+    "id": "files.search",
+    "permission": "read",
+    "kind": "file",
+    "target": "files-search",
+    "confirm": false,
+    "callback": "app.run / app.quiet \u2192 client.file",
+    "capability": "files.search"
+  },
+  {
+    "id": "files.preview",
+    "permission": "read",
+    "kind": "file",
+    "target": "files-preview",
+    "confirm": false,
+    "callback": "app.run / app.quiet \u2192 client.file",
+    "capability": "files.preview"
+  },
+  {
+    "id": "files.upload",
+    "permission": "upload",
+    "kind": "file",
+    "target": "files-upload",
+    "confirm": true,
+    "callback": "app.run / app.quiet \u2192 client.file",
+    "capability": "files.upload"
+  },
+  {
+    "id": "files.download",
+    "permission": "read",
+    "kind": "file",
+    "target": "files-download",
+    "confirm": false,
+    "callback": "app.run / app.quiet \u2192 client.file",
+    "capability": "files.download"
+  },
+  {
+    "id": "files.mkdir",
+    "permission": "manage",
+    "kind": "file",
+    "target": "files-mkdir",
+    "confirm": true,
+    "callback": "app.run / app.quiet \u2192 client.file",
+    "capability": "files.mkdir"
+  },
+  {
+    "id": "files.copy",
+    "permission": "manage",
+    "kind": "file",
+    "target": "files-copy",
+    "confirm": true,
+    "callback": "app.run / app.quiet \u2192 client.file",
+    "capability": "files.copy"
+  },
+  {
+    "id": "files.rename",
+    "permission": "manage",
+    "kind": "future",
+    "target": "files.rename",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "files.rename"
+  },
+  {
+    "id": "files.move",
+    "permission": "manage",
+    "kind": "future",
+    "target": "files.move",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "files.move"
+  },
+  {
+    "id": "files.delete",
+    "permission": "manage",
+    "kind": "future",
+    "target": "files.delete",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "files.delete"
+  },
+  {
+    "id": "transfer.pause",
+    "permission": null,
+    "kind": "future",
+    "target": "transfer.pause",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "transfer.pause"
+  },
+  {
+    "id": "transfer.resume",
+    "permission": null,
+    "kind": "future",
+    "target": "transfer.resume",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "transfer.resume"
+  },
+  {
+    "id": "transfer.cancel",
+    "permission": null,
+    "kind": "future",
+    "target": "transfer.cancel",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "transfer.cancel"
+  },
+  {
+    "id": "transfer.retry",
+    "permission": null,
+    "kind": "future",
+    "target": "transfer.retry",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "transfer.retry"
+  },
+  {
+    "id": "desktop.start",
+    "permission": "desktop",
+    "kind": "desktop",
+    "target": "start",
+    "confirm": false,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.start",
+    "capability": "desktop.start"
+  },
+  {
+    "id": "desktop.stop",
+    "permission": "desktop",
+    "kind": "desktop",
+    "target": "stop",
+    "confirm": true,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.stop",
+    "capability": "desktop.stop"
+  },
+  {
+    "id": "desktop.getMonitors",
+    "permission": "desktop",
+    "kind": "desktop",
+    "target": "getMonitors",
+    "confirm": false,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.getMonitors",
+    "capability": "desktop.getMonitors"
+  },
+  {
+    "id": "desktop.selectMonitor",
+    "permission": "desktop",
+    "kind": "desktop",
+    "target": "selectMonitor",
+    "confirm": false,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.selectMonitor",
+    "capability": "desktop.selectMonitor"
+  },
+  {
+    "id": "desktop.setQuality",
+    "permission": "desktop",
+    "kind": "desktop",
+    "target": "setQuality",
+    "confirm": false,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.setQuality",
+    "capability": "desktop.setQuality"
+  },
+  {
+    "id": "desktop.setFrameRate",
+    "permission": "desktop",
+    "kind": "desktop",
+    "target": "setFrameRate",
+    "confirm": false,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.setFrameRate",
+    "capability": "desktop.setFrameRate"
+  },
+  {
+    "id": "desktop.pointerAbsolute",
+    "permission": "mouse",
+    "kind": "desktop",
+    "target": "pointerAbsolute",
+    "confirm": false,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.pointerAbsolute",
+    "capability": "desktop.pointerAbsolute"
+  },
+  {
+    "id": "desktop.getStats",
+    "permission": "desktop",
+    "kind": "desktop",
+    "target": "getStats",
+    "confirm": false,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.getStats",
+    "capability": "desktop.getStats"
+  },
+  {
+    "id": "desktop.setAudio",
+    "permission": "desktop",
+    "kind": "desktop",
+    "target": "setAudio",
+    "confirm": false,
+    "callback": "app.run / app.quiet / app.fast \u2192 client.desktop.setAudio",
+    "capability": "desktop.setAudio"
+  },
+  {
+    "id": "display.brightness",
+    "permission": null,
+    "kind": "future",
+    "target": "display.brightness",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "display.brightness"
+  },
+  {
+    "id": "display.night",
+    "permission": null,
+    "kind": "future",
+    "target": "display.night",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "display.night"
+  },
+  {
+    "id": "display.screenshot",
+    "permission": null,
+    "kind": "future",
+    "target": "display.screenshot",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "display.screenshot"
+  },
+  {
+    "id": "display.off",
+    "permission": null,
+    "kind": "future",
+    "target": "display.off",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "display.off"
+  },
+  {
+    "id": "power.lock",
+    "permission": null,
+    "kind": "future",
+    "target": "power.lock",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "power.lock"
+  },
+  {
+    "id": "power.sleep",
+    "permission": null,
+    "kind": "future",
+    "target": "power.sleep",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "power.sleep"
+  },
+  {
+    "id": "power.restart",
+    "permission": null,
+    "kind": "future",
+    "target": "power.restart",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "power.restart"
+  },
+  {
+    "id": "power.shutdown",
+    "permission": null,
+    "kind": "future",
+    "target": "power.shutdown",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "power.shutdown"
+  },
+  {
+    "id": "network.wifi",
+    "permission": null,
+    "kind": "future",
+    "target": "network.wifi",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "network.wifi"
+  },
+  {
+    "id": "network.bluetooth",
+    "permission": null,
+    "kind": "future",
+    "target": "network.bluetooth",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "network.bluetooth"
+  },
+  {
+    "id": "network.test",
+    "permission": null,
+    "kind": "future",
+    "target": "network.test",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "network.test"
+  },
+  {
+    "id": "apps.launch",
+    "permission": null,
+    "kind": "future",
+    "target": "apps.launch",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "apps.launch"
+  },
+  {
+    "id": "apps.switch",
+    "permission": null,
+    "kind": "future",
+    "target": "apps.switch",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "apps.switch"
+  },
+  {
+    "id": "apps.minimize",
+    "permission": null,
+    "kind": "future",
+    "target": "apps.minimize",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "apps.minimize"
+  },
+  {
+    "id": "apps.maximize",
+    "permission": null,
+    "kind": "future",
+    "target": "apps.maximize",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "apps.maximize"
+  },
+  {
+    "id": "apps.close",
+    "permission": null,
+    "kind": "future",
+    "target": "apps.close",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "apps.close"
+  },
+  {
+    "id": "apps.snap",
+    "permission": null,
+    "kind": "future",
+    "target": "apps.snap",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "apps.snap"
+  },
+  {
+    "id": "studio.macro",
+    "permission": null,
+    "kind": "future",
+    "target": "studio.macro",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "studio.macro"
+  },
+  {
+    "id": "studio.clipboard",
+    "permission": null,
+    "kind": "future",
+    "target": "studio.clipboard",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "studio.clipboard"
+  },
+  {
+    "id": "studio.presentation",
+    "permission": null,
+    "kind": "future",
+    "target": "studio.presentation",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "studio.presentation"
+  },
+  {
+    "id": "connection.disconnect",
+    "permission": null,
+    "kind": "future",
+    "target": "connection.disconnect",
+    "confirm": true,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "connection.disconnect"
+  },
+  {
+    "id": "media.output",
+    "permission": "media",
+    "kind": "future",
+    "target": "media.output",
+    "confirm": false,
+    "callback": "app.run \u2192 client.invoke",
+    "capability": "media.output"
+  },
+  {
+    "id": "nav.home",
+    "permission": null,
+    "kind": "local",
+    "target": "nav.home",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "nav.remote",
+    "permission": null,
+    "kind": "local",
+    "target": "nav.remote",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "nav.centre",
+    "permission": null,
+    "kind": "local",
+    "target": "nav.centre",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "nav.files",
+    "permission": null,
+    "kind": "local",
+    "target": "nav.files",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "remote.mouse",
+    "permission": null,
+    "kind": "local",
+    "target": "remote.mouse",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "remote.keyboard",
+    "permission": null,
+    "kind": "local",
+    "target": "remote.keyboard",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "remote.desktop",
+    "permission": null,
+    "kind": "local",
+    "target": "remote.desktop",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "keyboard.shortcuts",
+    "permission": null,
+    "kind": "local",
+    "target": "keyboard.shortcuts",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "keyboard.typing",
+    "permission": null,
+    "kind": "local",
+    "target": "keyboard.typing",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "keyboard.full",
+    "permission": null,
+    "kind": "local",
+    "target": "keyboard.full",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.browse",
+    "permission": null,
+    "kind": "local",
+    "target": "files.browse",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.send",
+    "permission": null,
+    "kind": "local",
+    "target": "files.send",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.history",
+    "permission": null,
+    "kind": "local",
+    "target": "files.history",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.open",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.open",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.back",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.back",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.section",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.section",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.theme",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.theme",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.graphics",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.graphics",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.glass",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.glass",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.glow",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.glow",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.motion",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.motion",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.adaptive",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.adaptive",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.reduce",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.reduce",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.sound",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.sound",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.soundLevel",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.soundLevel",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.soundStyle",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.soundStyle",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.soundGroup",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.soundGroup",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.soundPreview",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.soundPreview",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.favourite",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.favourite",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.sensitivity",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.sensitivity",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "settings.precision",
+    "permission": null,
+    "kind": "local",
+    "target": "settings.precision",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "mouse.fullscreen",
+    "permission": null,
+    "kind": "local",
+    "target": "mouse.fullscreen",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "mouse.scrollMode",
+    "permission": null,
+    "kind": "local",
+    "target": "mouse.scrollMode",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "mouse.dragMode",
+    "permission": null,
+    "kind": "local",
+    "target": "mouse.dragMode",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "keyboard.draft",
+    "permission": null,
+    "kind": "local",
+    "target": "keyboard.draft",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "keyboard.modifier",
+    "permission": null,
+    "kind": "local",
+    "target": "keyboard.modifier",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "keyboard.customAdd",
+    "permission": null,
+    "kind": "local",
+    "target": "keyboard.customAdd",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "keyboard.customRemove",
+    "permission": null,
+    "kind": "local",
+    "target": "keyboard.customRemove",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.inputMode",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.inputMode",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.input.direct",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.input.direct",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.input.trackpad",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.input.trackpad",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.zoom",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.zoom",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.resetZoom",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.resetZoom",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.rotate",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.rotate",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.fullscreen",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.fullscreen",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.toolbar",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.toolbar",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.pan",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.pan",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.config",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.config",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.keyboard",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.keyboard",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "desktop.info",
+    "permission": null,
+    "kind": "local",
+    "target": "desktop.info",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "centre.category",
+    "permission": null,
+    "kind": "local",
+    "target": "centre.category",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.root",
+    "permission": null,
+    "kind": "local",
+    "target": "files.root",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.folder",
+    "permission": null,
+    "kind": "local",
+    "target": "files.folder",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.sort",
+    "permission": null,
+    "kind": "local",
+    "target": "files.sort",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.layout",
+    "permission": null,
+    "kind": "local",
+    "target": "files.layout",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.select",
+    "permission": null,
+    "kind": "local",
+    "target": "files.select",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.query",
+    "permission": null,
+    "kind": "local",
+    "target": "files.query",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.pick",
+    "permission": null,
+    "kind": "local",
+    "target": "files.pick",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.destination",
+    "permission": null,
+    "kind": "local",
+    "target": "files.destination",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.clear",
+    "permission": null,
+    "kind": "local",
+    "target": "files.clear",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "files.cancelSelection",
+    "permission": null,
+    "kind": "local",
+    "target": "files.cancelSelection",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "dialog.cancel",
+    "permission": null,
+    "kind": "local",
+    "target": "dialog.cancel",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "dialog.confirm",
+    "permission": null,
+    "kind": "local",
+    "target": "dialog.confirm",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "studio.draft",
+    "permission": null,
+    "kind": "local",
+    "target": "studio.draft",
+    "confirm": false,
+    "callback": "Local React callback",
+    "capability": null
+  },
+  {
+    "id": "capsule.toggle",
+    "permission": null,
+    "kind": "local",
+    "target": "capsule.toggle",
+    "confirm": false,
+    "callback": "App.setState: expand/collapse connection capsule",
+    "capability": null
+  },
+  {
+    "id": "demo.reconnect",
+    "permission": null,
+    "kind": "local",
+    "target": "demo.reconnect",
+    "confirm": false,
+    "callback": "Preview client reconnect only; no real connection",
+    "capability": null
+  }
+]
